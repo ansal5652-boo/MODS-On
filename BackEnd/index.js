@@ -375,6 +375,7 @@ const UserSchemaStructure = new mongoose.Schema({
     }
 });
 
+
 const User = new mongoose.model("User_collection",UserSchemaStructure);
 
 app.post("/Newsignin", async (req, res) => {
@@ -655,7 +656,7 @@ app.post("/AddProduct", upload.single("image"), async (req, res) => {
   }
 });
 
-
+  
 app.get("/Addproduct",async(req,res)=>{
   try{
     const fetchcategory=await Category.find();
