@@ -1,0 +1,116 @@
+.signupmain{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.903);
+}
+
+.signupview{
+    width: 60%;
+    height: 80vh;
+   box-shadow: 4px 4px 100px rgb(81, 80, 80);
+    background-color: rgba(0, 0, 0, 0.936);
+    margin-left: 20%;
+    position: absolute;
+    margin-top: 5%;
+    border-radius: 10px;
+}
+
+
+.subsign{
+    width: 50%;
+    height: 80vh;
+    position: absolute;
+    margin-left: 40%;
+    
+
+}
+.subsign1{
+    width: 110%;
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+ 
+    
+  
+
+}
+.car{
+    content: url("C:\MERN stack\MODS On\FrontEnd\src\assets\turbo-update.jpg");
+    width: 40%;
+    height: 40vh;
+    margin-top: 200px;
+  
+}
+.font1{
+    color: rgb(148, 146, 146);
+     font-weight: bold;
+    margin-top: 100px;
+    margin-left: 150px;
+    position: absolute;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration:underline;
+}
+
+.text{
+    width: 100%;
+    height: 50px;
+   border: 2px solid rgb(148, 146, 146);
+    background-color: black;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 15px;
+    color: white;
+}
+
+
+.text1{
+    width: 110%;
+    height: 50px;
+    border: 2px solid rgb(148, 146, 146);
+    background-color: black;
+    border-radius: 10px;
+    margin-top: 20%;
+    font-size: 15px;
+    color: white;
+}
+
+.signin{
+    color: white;
+    font-weight: bold;
+  margin-left: 45%;
+  margin-top: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.text2{
+    width: 110%;
+    height: 50px;
+    border: none;
+    background-color: rgb(75, 75, 75);
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 15px;
+    color: white;
+}
+.text3{
+    width: 50%;
+    height: 50px;
+    border: 2px solid rgb(148, 146, 146);
+    background-color: black;
+    border-radius: 10px;
+    margin-top: 20px;
+    font-size: 15px;
+    color: white;
+}
+.gender{
+    color: rgb(148, 146, 146);
+   margin-top: 20px;
+}
+.birth{
+    margin-top: 100px;
+}
+.text2:hover{
+    background-color: grey;
+}

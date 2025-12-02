@@ -1,0 +1,312 @@
+
+
+.container1{
+    width: 100%;
+    position: absolute;
+
+}
+
+
+.main{
+    width: 100%;
+    height: 10vh;
+    border: none;
+   display: flex;
+     background-color: rgba(0, 0, 0, 0.841);
+  
+}
+.name{
+    width: 20%;
+    height: 10vh;
+
+
+
+}
+.font{
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-left: 60px;
+    position: absolute;
+
+}
+
+.search1{
+    width: 200px;
+    height: 35px;
+    margin-top: 18px;
+    margin-left: 60%;
+    position: absolute;
+    border: 2px solid  rgba(0, 0, 0, 0.841);
+    color: rgba(0, 0, 0, 0.841);
+    background-color: white;
+    font-size: 15px;
+    border-radius: 5px;
+}
+.subfont{
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 30px;
+
+}
+.singup{
+    width: 90px;
+    height: 35px;
+    border: 2px solid rgba(0, 0, 0, 0.841);
+    border-radius: 5px;
+    background-color: white;
+    color: rgba(0, 0, 0, 0.841);
+    margin-top: 18px;
+    margin-left: 60%;
+  
+}
+.singfont{
+    font-size: 15px;
+}
+
+.cart{
+     color: white;
+    font-size: 30px;
+    margin-top: 25px;
+    margin-left: 50px;
+}
+
+.menu{
+     color:white;
+    font-size: 30px;
+    margin-top: 25px;
+    margin-left: 50px;
+}
+
+
+
+
+
+.offers{
+    color: rgba(0, 0, 0, 0.841);
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 80px;
+    
+}
+
+.main2{
+    width: 100%;
+    height: 55vh;
+   border: none;
+}
+
+
+.mainview{
+    width: 100%;
+     height: 55vh;
+    border: none;
+
+}
+
+.offerimage1{
+    content: url("RE_DC03_web_Main_1601bf03-1f38-41dc-a017-e413ffba1a5b.webp");
+     width: 100%;
+     height: 55vh;
+}
+.offerimage2{
+    content: url("Screenshot 2025-09-29 141823.png");
+    width: 100%;
+    height: 55vh;
+}
+.offerimage3{
+    content: url("Screenshot 2025-09-29 141625.png");
+    width: 100%;
+    height: 55vh;
+}
+
+
+
+/* ------------------------------------------------ */
+
+
+
+
+
+.mainview1{
+    width: 100%;
+    height:47vh;
+    border: none;
+
+}
+.carview{
+    width:100%;
+    height:5vh;
+    display: flex; 
+    justify-content: space-around;
+   background-color: rgba(0, 0, 0, 0.841);
+    border: none;
+    color: white;
+    align-items: center;
+
+}
+.carview1{
+    width:90%;
+    margin-left: 80px;
+    height:40vh;
+    display: flex; 
+     margin-top: 20px;
+    justify-content: space-between;
+    border: none;
+    
+
+}
+.cars{
+    width: 30%;
+    height: 35vh;
+  border: none;
+  border-radius: 10px;
+    content: url("Screenshot 2025-07-07 144304.png");
+    box-shadow: 4px 4px 10px gray;
+}
+.cars1{
+    width: 30%;
+    height: 35vh;
+    border: none;
+      border-radius: 10px;
+    content: url("Screenshot 2025-07-07 144248.png");
+   box-shadow: 4px 4px 10px gray;
+}
+.cars2{
+    width: 30%;
+    height: 35vh;
+    border: none;
+      border-radius: 10px;
+    content: url("Screenshot 2025-07-07 144319.png");
+    box-shadow: 4px 4px 10px gray;
+}
+
+
+
+
+/* ---------------------------------------------------- */
+
+.policy{
+    width: 100%;
+    height: 16vh;
+    content: url("Screenshot 2025-07-08 122220.png");
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.signupmain{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.903);
+}
+
+.signupview{
+    width: 60%;
+    height: 80vh;
+   box-shadow: 4px 4px 100px rgb(81, 80, 80);
+    background-color: rgba(0, 0, 0, 0.936);
+    margin-left: 20%;
+    position: absolute;
+    margin-top: 5%;
+    border-radius: 10px;
+}
+
+
+.subsign{
+    width: 50%;
+    height: 80vh;
+    position: absolute;
+    margin-left: 45%;
+  
+
+}
+.car{
+    content: url("C:\MERN stack\MODS On\FrontEnd\src\assets\turbo-update.jpg");
+    width: 40%;
+    height: 40vh;
+    margin-top: 100px;
+  
+}
+.font1{
+    color: rgb(148, 146, 146);
+     font-weight: bold;
+    margin-top: 30px;
+    margin-left: 20px;
+    position: absolute;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.text{
+    width: 100%;
+    height: 50px;
+     border: 2px solid rgb(148, 146, 146);
+    background-color: black;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 10px;
+    font-size: 15px;
+    color: white;
+}
+
+.signin{
+    color:rgb(148, 146, 146);
+    font-weight: bold;
+  margin-left: 45%;
+  margin-top: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.eye{
+    border: none;
+    color: white;
+    background-color: black;
+    
+    margin-left: 90%;
+    
+}
+.text2{
+    width: 102%;
+    height: 50px;
+    border: none;
+    background-color: rgb(75, 75, 75);
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 10px;
+    font-size: 15px;
+    color: white;
+}
+.link{
+      margin-top: 100px;
+    margin-left: 10px;
+    font-size: 15px;
+    color: white;
+    justify-content: space-around;
+    display: flex;
+}
+.text2:hover{
+    background-color: grey;
+}
+
+
+
+
+
+
+
+
+
+
+

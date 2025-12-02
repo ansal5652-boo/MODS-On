@@ -1,0 +1,35 @@
+.main{
+    width: 97%;
+    height:60px ;
+    border: 3px solid rgb(100, 98, 98) ;
+    margin-left: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: rgba(236, 234, 234, 0.54);
+    justify-content: center;
+    display: flex;
+    column-gap: 150px;
+}
+.links{
+    font-size: 18px;
+    text-decoration: none;
+    align-content: center;
+    color: rgb(63, 62, 62) ;
+    font-weight: bold;
+    
+}
+.line{
+    border: 3px solid rgb(195, 30, 30);
+    border-radius: 5px;
+    width: auto;
+    height: 0px;
+    visibility: hidden;
+    
+}
+.line2{
+    border: 3px solid rgb(195, 30, 30);
+    border-radius: 5px;
+    width: auto;
+    height: 0px;
+    
+}

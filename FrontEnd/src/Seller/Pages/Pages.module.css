@@ -1,0 +1,236 @@
+.main{
+    width: 100%;
+    height:10vh;
+    border: none ;
+    display: flex;
+}
+.list{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(82, 82, 82);
+    margin-left: 48%;
+     margin-top: 20px;
+     text-decoration:underline rgb(205, 54, 54);
+}
+.search{
+    width: 300px;
+    height: 30px;
+    border: 1px solid ;
+    margin-left: 100%;
+    margin-top: 20px;
+}
+.searchicon{
+    position: absolute;
+    font-size: 25px;
+    background-color: rgb(1, 1, 1);  
+    border: none;
+    color: white;
+    margin-left: 89%;
+     margin-top: 20px;
+
+}
+
+
+
+.product{
+   font-size: 30px;
+    font-weight: bold;
+    color: rgb(82, 82, 82);
+    margin-left: 46%;
+     margin-top: 20px;
+     text-decoration:underline rgb(205, 54, 54);
+}
+
+.btn{
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    height: 35px;
+    margin-top: 20px;
+    margin-left: 28%;
+}
+
+.btnsave{
+    width: 90px;
+    height: 35px;
+    background-color: white;
+    border: 2px solid rgb(61, 177, 61);
+       border-radius: 10px;
+       font-size: 15px;
+       
+}
+.btncancel{
+    width: 90px;
+    height: 35px;
+    background-color: white;
+    border: 2px solid rgb(141, 29, 29);
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.btnsave:hover{
+    box-shadow: 1px 1px 4px  rgb(61, 177, 61);
+    background-color: rgb(61, 177, 61) ;
+    color: white;
+}
+.btncancel:hover{
+    box-shadow: 1px 1px 4px  rgb(141, 29, 29);
+    background-color: rgb(141, 29, 29);
+    color: white;
+}
+
+
+
+
+
+
+
+.main2{
+    width: 100%;
+    height: 70vh;
+    border: none;
+    display: flex;
+    justify-content: space-around;
+}
+.class{
+    width: 47%;
+    height: 60vh;
+    border: 2px solid rgb(82, 82, 82);
+    border-radius: 5px;
+    margin-top: 30px;
+    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    
+}
+.class1{
+    width: 47%;
+    height: 60vh;
+    border: 2px solid rgb(82, 82, 82) ;
+    border-radius: 5px;
+    margin-top: 30px;
+}
+.name{
+    width: 90%;
+    height: 5vh;
+    border: 2px solid;
+    border-radius: 5px;
+    margin-top: 30px;
+    margin-left: 5%;
+}
+
+.des{
+    width: 90%;
+    height: 15vh;
+    border: 2px solid;
+    border-radius: 5px;
+    margin-top: 30px;
+    margin-left: 5%;
+}
+.price{
+    width: 50%;
+    height: 5vh;
+    border: 2px solid;
+    border-radius: 5px;
+    margin-left: 5%;
+    margin-top: 30px;
+}
+
+.signin{
+  visibility: none;
+  opacity: 0;
+  color: white;
+  position: absolute;
+   width: 10%;
+   height: 50px;
+    margin-top: 23.5%;
+    margin-left: 19%;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+
+.choose{
+    width: 22%;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+    margin-top: 50%;
+    margin-left: 40%;
+   color: rgb(255, 255, 255);
+   background-color: rgb(61, 203, 111);
+   font-size: 15px;
+}
+
+
+.image{
+    width: 30%;
+    height: 40vh;
+    margin-top: 30px;
+    margin-left: 8.5%;
+    border-radius: 20px;
+    border: 1px solid ;
+    position: absolute;
+}
+
+
+.main2{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: scroll;
+    justify-content:left;
+}
+
+.inventory{
+    width:350px;
+    height: 450px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin-top: 50px;
+    margin-left: 25px;
+    
+}
+
+.imgproduct{
+    width: 100%;
+    height: 40%;
+    object-fit:fill;
+    border-radius: 10px;
+
+}
+
+
+.deleteproduct{
+    width: 350px;
+    height: 50px;
+    margin-top: 30%;
+    border-radius:10px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+}
+
+.deleteproduct:hover{
+    background-color: grey;
+}
+.phead{
+    font-size: 20px;
+    font-weight: bold;
+    color: brown;
+}
+.pprice{
+    font-size: 17px;
+    margin-top: 10px;
+    margin-left: 5px;
+
+}
+.pbrand{
+    font-size: 17px;
+    margin-top: 10px;
+    margin-left: 5px;
+    color: rgb(10, 10, 123);
+}

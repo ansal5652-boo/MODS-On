@@ -1,0 +1,106 @@
+*{margin: 0px;}
+.main{
+    width: 230px;
+    height: 95vh;
+    margin-top: 20px;
+    border-radius: 5px;
+    margin-left: 20px;
+    position: absolute;
+    background-color:#313131;
+}
+.btn1{
+    
+    border-radius: 10px;
+    width:210px;
+    height: 40px;
+    margin-top: 50px;
+    margin-left: 10px;
+    font-size: 15px;
+
+}
+
+.clkbtn{
+    border-radius: 10px;
+    width:210px;
+    height: 40px;
+    margin-top: 50px;
+    margin-left: 10px;
+    font-size: 15px;
+    background-color: #00E59B
+}
+.btn2{
+    
+    border-radius: 10px;
+    width:210px;
+    height: 40px;
+    margin-top: 20px;
+    font-size: 15px;
+    margin-left: 10px;
+}
+
+
+.txt{
+    margin-top: 10px;
+    margin-left: 55px;
+    position: absolute;
+    font-size: 17px;
+    color: rgb(255, 255, 255);
+}
+
+.icon{
+    font-size: 20px;
+    position: absolute;
+    color: white;
+    margin-top: 10px;
+    margin-left: 15px;
+}
+.btn1:hover{
+    background-color: #00FF9D ;
+}
+
+.btn2:hover{
+    background-color: #00E59B;
+}
+
+.adminbox{
+    width: 230px;
+    height: 90px;
+    border: none;
+    background-color: #12121262 ;
+   
+}
+.admintxt{
+    font-size: 30px;
+    font-weight: bold;
+     margin-top: 30px;
+     margin-left: 100px;
+     color: white;
+     position: absolute;
+     
+}
+.profile{
+    position: absolute;
+    font-size: 60px;
+    color: white;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.logbtn{
+    border: none;
+     background-color: #12121200 ;
+    font-size:20px;
+   position: absolute;
+    color: white;
+    width: 50px;
+    height: 30px;
+    margin-top:250px;
+    margin-left: 10px;
+    border-radius: 10px;
+}
+
+.logbtn:hover{
+     color: #00E59B;
+     font-size: 25px;
+     
+}

@@ -1,0 +1,102 @@
+.container1{
+    width: 100%;
+    position: absolute;
+
+}
+
+
+.main{
+    width: 100%;
+    height: 10vh;
+    border: none;
+   display: flex;
+     background-color: rgba(0, 0, 0, 0.841);
+     box-shadow: 1px 1px 4px;
+  
+}
+.name{
+    width: 20%;
+    height: 10vh;
+
+
+
+}
+.font{
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-left: 60px;
+    position: absolute;
+
+}
+
+.search1{
+    width: 200px;
+    height: 35px;
+    margin-top: 18px;
+    margin-left: 80%;
+    position: absolute;
+    border: 2px solid  rgba(0, 0, 0, 0.841);
+    color: rgba(0, 0, 0, 0.841);
+    background-color: white;
+    font-size: 15px;
+    border-radius: 5px;
+}
+.subfont{
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 30px;
+
+}
+.singup{
+    width: 90px;
+    height: 35px;
+    border: 2px solid rgba(0, 0, 0, 0.841);
+    border-radius: 5px;
+    background-color: white;
+    color: rgba(0, 0, 0, 0.841);
+    margin-top: 18px;
+    margin-left: 70%;
+  
+}
+.singfont{
+    font-size: 15px;
+}
+
+.bar{
+    width: 100%;
+    height:6vh;
+    border: none;
+    display: flex;
+    justify-content: space-around;
+    font-size: 18px;
+    font-weight: bold;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.841);
+    margin-top: 2px;
+    box-shadow: 1px 1px 4px;
+    
+}
+.link{
+    text-decoration: none;
+      color: rgb(255, 255, 255);  
+}
+
+
+.line{
+    border: 3px solid rgb(195, 30, 30);
+    border-radius: 5px;
+    width: auto;
+    height: 0px;
+    visibility: hidden;
+    
+}
+.line2{
+    border: 3px solid rgb(195, 30, 30);
+    border-radius: 5px;
+    width: auto;
+    height: 0px;
+    
+}

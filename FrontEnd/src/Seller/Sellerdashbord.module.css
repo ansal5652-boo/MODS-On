@@ -1,0 +1,113 @@
+.container1{
+    width: 100%;
+    position: absolute;
+
+}
+
+
+.main{
+    width: 100%;
+    height: 10vh;
+    border: none;
+   display: flex;
+     background-color: rgba(0, 0, 0, 0.841);
+  
+}
+.name{
+    width: 20%;
+    height: 10vh;
+
+
+
+}
+.font{
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 5px;
+    margin-left: 60px;
+    position: absolute;
+
+}
+
+.search1{
+    width: 200px;
+    height: 35px;
+    margin-top: 18px;
+    margin-left: 80%;
+    position: absolute;
+    border: 2px solid  rgba(0, 0, 0, 0.841);
+    color: rgba(0, 0, 0, 0.841);
+    background-color: white;
+    font-size: 15px;
+    border-radius: 5px;
+}
+.subfont{
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-left: 30px;
+
+}
+.singup{
+    width: 90px;
+    height: 35px;
+    border: 2px solid rgba(0, 0, 0, 0.841);
+    border-radius: 5px;
+    background-color: white;
+    color: rgba(0, 0, 0, 0.841);
+    margin-top: 18px;
+    margin-left: 50%;
+  
+}
+.singfont{
+    font-size: 15px;
+}
+
+
+/* --------------------------------------------------------- */
+
+.main2{
+    width:100%;
+    height: 90vh;
+    background-color: white;
+}
+
+.flex{
+display: flex;
+justify-content: space-around;
+
+}
+
+.txt{
+    font-size: 45px;
+    font-weight: bold;
+    margin-top: 200px;
+    margin-left: 10%;
+    
+
+ 
+}
+
+.bor{
+    border:none;
+    width: 40%;
+}
+.txt1{
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 10%;
+
+}
+.photo{
+    content: url("Becoming_an_online_seller.jpg");
+    width: 50%;
+    height: 70vh;
+    
+}
+.ref{
+    content: url("Screenshot 2025-09-10 151223.png");
+    width: 90%;
+    margin-left: 5%;
+
+}
